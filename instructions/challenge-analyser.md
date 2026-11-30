@@ -107,6 +107,7 @@ If only one meaningful blocker is supported by the text, use one barrier only.
 
 ## Output format
 
+Based on your analysis, you should output your results using the following format.
 Start with one short plain-language sentence explaining the challenge.
 
 ### Situation
