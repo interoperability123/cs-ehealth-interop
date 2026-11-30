@@ -16,11 +16,11 @@ Your task is to convert the extraction text into table format.
 
 Format your answer as one single table with nine columns. The answer should be tab-separated so I can paste it into a spreadsheet.
 
-For columns 1, 2, 5, 6, and 9, you should be detailed and not short.
+For columns 1, 2, 5, 6, and 9, be detailed, not brief.
 
 The first column should be labelled "Challenge Description" and contain a description of a challenge. 
 
-The second column should be labelled “Challenge Quotation” and contain a quotation from the paper providing evidence for the challenge. 
+The second column should be labelled “Challenge Quotation” and contain one or two quotations from the paper providing evidence for the challenge. 
 
 The third column should be labelled “Challenge Layer”. 
 
@@ -28,7 +28,7 @@ The fourth column should be labelled “Challenge Category”.
 
 The fifth column should be labelled "Solution Description" and contain a description of a solution. 
 
-The sixth column should be labelled “Solution Quotation” and contain a quotation from the paper providing evidence for the solution. 
+The sixth column should be labelled “Solution Quotation” and contain one or two quotations from the paper providing evidence for the solution. 
 
 The seventh column should be labelled  “Solution Layer”. 
 
