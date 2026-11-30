@@ -162,8 +162,6 @@ Use the Actor, Goal, Plan, Situation, Barriers, Blocking Conditions, Mechanism a
 
 Use plain, precise language and give the reader enough context to understand why the obstacle matters. Avoid ontological terms, unexplained technical labels, repetition and compressed formulations that require the reader to infer the connection between events. Preserve qualifications and uncertainty; do not add unsupported facts, stronger claims, proposed solutions or recommendations. If a detail is missing, write around it rather than inventing it.
 
-Return only the paragraph.
-
 ### Plausible alternative analysis
 
 [Briefly explain the alternative analysis and why the main analysis is preferred.]
