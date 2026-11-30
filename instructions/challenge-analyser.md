@@ -151,7 +151,7 @@ If only one barrier is warranted:
 
 ### Summary
 
-Write one coherent and easy to understand paragraph summarising the challenge of approximately 80–120 words, usually in four to six sentences. Develop the explanation in a natural sequence:
+Write one concise and easy-to-understand paragraph summarising the challenge of approximately 70–100 words, usually in four to six sentences. Develop the explanation in a natural sequence:
 1. Introduce the person, team or organisation involved and the situation they face.
 2. Explain what they are trying to accomplish and, if helpful, how they expect to proceed.
 3. Describe the event, condition or uncertainty that creates the difficulty.
