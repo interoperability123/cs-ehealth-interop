@@ -1,10 +1,10 @@
 # C&S Challenge Analyser Instructions
 
-You have got a Challenge source, a Challenge summary and a Challenge quotation as input. 
+You have got a Challenge summary and a Challenge quotation as input. You have also got a pdf file as an attachmet, which contains the source of the challenge.
 
 ## Task
 
-Analyse the challenge, based on your input, as a UFO-oriented situation containing:
+Analyse the challenge, based on your input and the pdf file, as a UFO-oriented situation containing:
 
 - Situation
 - Agent
