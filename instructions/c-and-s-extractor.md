@@ -30,7 +30,7 @@ For each challenge that you identify, I want you to do the following:
     
     - I want you to provide one or two quotations from the paper that provide evidence for the challenge.
     
-    - Then, nap the solution to  one category in the Solution Category spreadsheet. 
+    - Then, map the solution to  one category in the Solution Category spreadsheet. 
     
     - And explain why this solution matches the solution category. 
     
@@ -61,6 +61,8 @@ Solution quotation
 Solution category 
 
 Justification of category
+
+Maturity of solution
 
 Confidence level
 
