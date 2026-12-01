@@ -22,17 +22,17 @@ The first column should be labelled "Challenge Description" and contain a descri
 
 The second column should be labelled “Challenge Quotation” and contain one or two quotations from the paper providing evidence for the challenge. 
 
-The third column should be labelled “Challenge Layer”. 
+The third column should be labelled “Challenge Layer”; the allowed values are {Infrastructure, Applications, Information, Care Process, Polcy, Legal and Regulatory}. 
 
-The fourth column should be labelled “Challenge Category”. 
+The fourth column should be labelled “Challenge Category”; this should only be the Category Id. 
 
 The fifth column should be labelled "Solution Description" and contain a description of a solution. 
 
 The sixth column should be labelled “Solution Quotation” and contain one or two quotations from the paper providing evidence for the solution. 
 
-The seventh column should be labelled  “Solution Layer”. 
+The seventh column should be labelled  “Solution Layer”; the allowed values are {Infrastructure, Applications, Information, Care Process, Polcy, Legal and Regulatory}. 
 
-The eighth column should be labelled “Solution Category”. 
+The eighth column should be labelled “Solution Category”; this should only be the Category Id. 
 
 The ninth column should be labelled “Mechanism”, which explains how the solution addresses the challenge. 
 
