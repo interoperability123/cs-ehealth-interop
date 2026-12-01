@@ -14,7 +14,7 @@ You can choose the language model used for the AI-assisted steps on the [Home pa
 
 1. Upload the paper as a PDF under **Source**. Enter the **Number of challenges** you want the tool to look for and select **Extract**.
 2. Read each challenge alongside its proposed solution and supporting quotations. Check that the paper describes the challenge and connects the proposed solution to it.
-3. Select **Create records** for a tab-separated table you can paste into a spreadsheet, with one row per challenge–solution pair. When you feel confident, paste the records into the spreadsheet XXX.
+3. Select **Create records** for a tab-separated table you can paste into a spreadsheet, with one row per challenge–solution pair. When you feel confident, paste the records into the [Extracts spreadsheet][extracts]. Note that you also need to add a source ID in column A and a counter in column B.
 4. To develop a pair further, take its summaries and quotations to **Articulate**.
 
 **How many challenges should I request?** Start with two. If both describe essentially the same challenge in different words, run the extraction again with one. If they describe distinct challenges, try three. Stop increasing the number when another pass repeats an earlier challenge or the paper offers too little evidence for a separate one; this often occurs when the challenge is too general.
@@ -62,3 +62,4 @@ Enter a topic, choose among **Europe PMC**, **Crossref** and **arXiv**, and opti
 [search]: https://ehealth-interop-challenges-solutions.lovable.app/search
 [papers]: https://ehealth-interop-challenges-solutions.lovable.app/recent-papers
 [reeif]: https://health.ec.europa.eu/document/download/84839361-c768-4ad5-b7ca-e46b2123fef2_en#page=10
+[extracts]: https://docs.google.com/spreadsheets/d/1v9X_e6yiKQG08VFjRgRxLm3IBEk4Up3bwdMn8TQNv9o/edit?usp=sharing
