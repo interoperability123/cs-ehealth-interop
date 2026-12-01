@@ -46,7 +46,7 @@ Description of challenge
 
 Challenge quotation
 
-Challenge category 
+Challenge category and Challenge code
 
 Justification of category
 
@@ -58,7 +58,7 @@ Description of solution
 
 Solution quotation
 
-Solution category 
+Solution category and Solution code
 
 Justification of category
 
