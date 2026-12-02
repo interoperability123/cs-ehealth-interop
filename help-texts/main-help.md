@@ -21,15 +21,16 @@ You can choose the language model used for the AI-assisted steps on the [Home pa
 
 ## Articulate
 
-An *articulation* is a structured explanation of one challenge or solution. If you already have a summary and a supporting quotation, you can start here.
+An *articulation* is a structured explanation of one challenge or solution. If you have generated a summary and a supporting quotation from the **Extract** function, you can use it here.
 
 ### [Articulate Challenge][art-ch]
 
-Enter the **Challenge summary** in your own words, paste the authors’ words into **Challenge quotation**, and select **Articulate**. Check who is trying to achieve what and how they plan to do it. Then read the explanation of the obstacle. For example, a data-sharing link can be a *barrier* when it transmits updates unreliably. Its unreliability is the *blocking condition*. The *mechanism* explains how a failed transfer leaves a nurse without the latest medication list.
+Enter the **Challenge summary** in your own words, paste the authors’ words into **Challenge quotation**, and select **Articulate without source**. 
+If you have uploaded the **Challenge source**, you can also select **Articulate with source**-
 
 ### [Articulate Solution][art-sol]
 
-Enter the **Solution summary** and **Solution quotation**, then paste the **Challenge articulation** for the challenge it addresses. Select **Articulate**. Check what the solution changes and how that change helps the actor achieve the goal. The actor may keep the same goal while changing the plan, the systems used, or the rules governing their use.
+Enter the **Solution summary** and **Solution quotation**, then paste the **Challenge articulation** for the challenge it addresses. Select **Articulate**. 
 
 On either page, attach the source PDF and select **Validate** to check the articulation against the paper. You can edit the articulation and ask a follow-up question such as “Which passage supports this explanation, and which part have we inferred?”
 
