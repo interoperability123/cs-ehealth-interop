@@ -6,7 +6,7 @@ For determining the ReEIF Category, you need the following spreadsheet: https://
 
 ## Task
 
-Convert the challenge analysis into a row format that I can paste into a spreadsheet. The following columns should be used. 
+Convert the Challenge articulation into a row format that I can paste into a spreadsheet. The following columns should be used. Copy the contents of the fields in the Challenge articulation verbatim into the columns. 
 Keep the columns tab-separated so I can paste your answer into a spreadsheet. 
  
 - Name 
