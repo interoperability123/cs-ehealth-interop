@@ -2,7 +2,7 @@
 
 You have got a Challenge articulation, a ReEIF layer and a ReEIF category as input.
 
-For determining the ReEIF Category, you need the following spreadsheet: https://docs.google.com/spreadsheets/d/1CwfAeHUyJPxdgFwcizibKplEXI3P-DWbu59-nKc5tuA/edit?usp=sharing
+You have also got a document attached that contains ReEIF categories.
 
 ## Task
 
