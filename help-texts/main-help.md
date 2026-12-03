@@ -32,7 +32,9 @@ When you are happy with the **Challenge articulation**, you can select **Create 
 
 ### [Articulate Solution][art-sol]
 
-Enter the **Solution summary** and **Solution quotation**, then paste the **Challenge articulation** for the challenge it addresses. Select **Articulate**. 
+Enter the **Solution summary** and **Solution quotation**, then paste the **Challenge articulation** for the challenge it addresses. Select **Articulate without source**. If you have uploaded the **Solution source**, you can also select **Articulate with source**- The result will appear in the **Solution articulation**, and you may edit it as desired. 
+
+When you are happy with the **Solution articulation**, you can select **Create record** for a tab-separated table you can paste into a spreadsheet; you can use the default [Solutions spreadsheet][solutions]. Note that you also need to add a source ID in column A and a counter in column B. 
 
 On either page, attach the source PDF and select **Validate** to check the articulation against the paper. You can edit the articulation and ask a follow-up question such as “Which passage supports this explanation, and which part have we inferred?”
 
@@ -67,3 +69,4 @@ Enter a topic, choose among **Europe PMC**, **Crossref** and **arXiv**, and opti
 [papers]: https://ehealth-interop-challenges-solutions.lovable.app/recent-papers
 [reeif]: https://health.ec.europa.eu/document/download/84839361-c768-4ad5-b7ca-e46b2123fef2_en#page=10
 [extracts]: https://docs.google.com/spreadsheets/d/1v9X_e6yiKQG08VFjRgRxLm3IBEk4Up3bwdMn8TQNv9o/edit?usp=sharing
+[solutions]: https://docs.google.com/spreadsheets/d/1j7p2IVQAqJUUs8YU3PNGYBLYVukNfHxG5cVYhvW0OZs/edit?usp=sharing
