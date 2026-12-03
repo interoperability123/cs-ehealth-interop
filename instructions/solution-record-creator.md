@@ -1,6 +1,7 @@
 # C&S Solution Record Creator Instructions
 
-You have got a Solution articulation and a Challenge articulation, a ReEIF layer and a ReEIF category as input.
+You have got a Solution articulation and a Challenge articulation as input.
+You have also got a document attached that contains ReEIF categories.
 
 ## Task
 
@@ -22,16 +23,15 @@ If you identify a Removed Constituent, it should exist in the (Barrier or Consti
 
 Before writing the output, explicitly test whether the proposed solution changes the end or only the means. If it changes only the means, do not revise the goal. 
 
-ID 
-Name 
-ReEIF Layer 
-ReEIF Category 
-Revised Goal 
-Revised Plan 
-Added Constituent 
-Revised Constituent 
-Removed Constituent 
-Solution Mechanism 
+- Name 
+- ReEIF Layer (the allowed values are {Infrastructure, Applications, Information, Care Process, Polcy, Legal and Regulatory})
+- ReEIF Category (allowed values are in the ID field in the ReEIF Category spreadsheet)
+- Revised Goal 
+- Revised Plan 
+- Added Constituent 
+- Revised Constituent 
+- Removed Constituent 
+- Solution Mechanism 
 
 Keep the columns tab-separated so I can paste your answer into a spreadsheet. 
 
