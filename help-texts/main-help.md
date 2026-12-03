@@ -26,7 +26,9 @@ An *articulation* is a structured explanation of one challenge or solution. If y
 ### [Articulate Challenge][art-ch]
 
 Enter the **Challenge summary** in your own words, paste the authors’ words into **Challenge quotation**, and select **Articulate without source**. 
-If you have uploaded the **Challenge source**, you can also select **Articulate with source**- The result will appear in the **Challenge articulation**, and you may edit it as desired. When you are happy with the **Challenge articulation**, you can select **Create record** for a tab-separated table you can paste into a spreadsheet; you can use the default [Challenge spreadsheet][challenges}. Note that you also need to add a source ID in column A and a counter in column B. 
+If you have uploaded the **Challenge source**, you can also select **Articulate with source**- The result will appear in the **Challenge articulation**, and you may edit it as desired. 
+
+When you are happy with the **Challenge articulation**, you can select **Create record** for a tab-separated table you can paste into a spreadsheet; you can use the default [Challenges spreadsheet][challenges]. Note that you also need to add a source ID in column A and a counter in column B. 
 
 ### [Articulate Solution][art-sol]
 
