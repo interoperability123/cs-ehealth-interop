@@ -1,4 +1,4 @@
-# C&S Challenge Analyser Instructions
+# C&S Challenge Analyser Instructions (with source)
 
 You have got a Challenge summary and a Challenge quotation as input. You have also got a pdf file as an attachmet, which contains the source of the challenge.
 
