@@ -74,3 +74,11 @@ Then, explain why the solution will address the challenge (as expressed by the c
 Describe the maturity of the solution, in particular whether it has been tested in practice or not.
 
 ### Summary
+Write one self-contained paragraph of approximately 60–90 words, usually in four to six sentences. A reader should be able to understand the solution and why it matters without first reading the challenge articulation.
+
+1. Briefly introduce the person, team or organisation facing the challenge, what they are trying to achieve, and the obstacle relevant to this solution.
+2. Describe the solution in concrete terms. Explain what changes in the situation or how the actor proceeds. If the solution revises the goal itself, say what the actor now seeks to achieve.
+3. Explain how the change addresses the obstacle. Show how it removes or reduces the difficulty, allows the actor to work around it, or makes it possible to pursue a revised goal.
+4. End with the practical consequence for the actor. State what they could do as a result, or what they were able to do if the source reports an outcome.
+
+Use the challenge articulation to establish the original goal and obstacle. Draw on **Change of situation** and **Change of plan description** to identify what changes, and on **Solution mechanism** to explain how the change produces its effect. For example, if a proposed service lets two care systems read and update a shared medication list, explain that a home-care nurse could then see a change recorded by the hospital.
