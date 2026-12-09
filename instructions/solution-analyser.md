@@ -69,3 +69,8 @@ Make sure that you have used Markdown to format your answer.
 
 ### Solution mechanism
 Then, explain why the solution will address the challenge (as expressed by the challenge articulation), i.e. the mechanism by which the solution addresses the challenge.
+
+### Maturity 
+Describe the maturity of the solution, in particular whether it has been tested in practice or not.
+
+### Summary
