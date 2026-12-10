@@ -31,7 +31,9 @@ Before writing the output, explicitly test whether the proposed solution changes
 - Added Constituent 
 - Revised Constituent 
 - Removed Constituent 
-- Solution Mechanism 
+- Solution Mechanism
+- Maturity
+- Summary 
 
 Keep the columns tab-separated so I can paste your answer into a spreadsheet. 
 
