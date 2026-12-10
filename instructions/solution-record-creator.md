@@ -5,7 +5,7 @@ You have also got a document attached that contains ReEIF categories.
 
 ## Task
 
-Convert the solution analysis into a row format that I can paste into a spreadsheet. The following columns should be used.  
+Convert the Solution articulation into a row format that I can paste into a spreadsheet. The following columns should be used.  
 
 If the solution introduces both a technical artefact and a governing description, and neither is merely part of the focal actor’s action, 
 include both under Added Constituent. 
@@ -31,9 +31,9 @@ Before writing the output, explicitly test whether the proposed solution changes
 - Added Constituent 
 - Revised Constituent 
 - Removed Constituent 
-- Solution Mechanism
-- Maturity
-- Summary 
+- Solution Mechanism (keep this verbatim from the Solution articulation)
+- Maturity (keep this verbatim from the Solution articulation)
+- Summary (keep this verbatim from the Solution articulation)
 
 Keep the columns tab-separated so I can paste your answer into a spreadsheet. 
 
