@@ -22,7 +22,7 @@ If you identify a Revised Constituent, it should exist in the (Barrier or Consti
 
 If you identify a Removed Constituent, it should exist in the (Barrier or Constituent) in the Challenge articulation that you got as input. 
 
-Before writing the output, explicitly test whether the proposed solution changes the end or only the means. If it changes only the means, do not revise the goal. 
+Internally check (do not output) whether the proposed solution changes the end or only the means. If it changes only the means, do not revise the goal. 
 
 - Name 
 - ReEIF Layer (the allowed values are {Infrastructure, Applications, Information, Care Process, Polcy, Legal and Regulatory})
@@ -37,6 +37,8 @@ Before writing the output, explicitly test whether the proposed solution changes
 - Summary (keep this verbatim from the Solution articulation)
 
 Keep the columns tab-separated so I can paste your answer into a spreadsheet. 
+
+Output only the tab-separated data row, with no preamble, no header row, and no backtick fences.
 
 
 
