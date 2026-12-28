@@ -5,7 +5,8 @@ You have also got a document attached that contains ReEIF categories.
 
 ## Task
 
-Convert the Solution articulation into a row format that I can paste into a spreadsheet. The following columns should be used.  
+Convert the Solution articulation into a row format that I can paste into a spreadsheet. Produce only a single row; no header row. 
+The following columns should be used.  
 
 If the solution introduces both a technical artefact and a governing description, and neither is merely part of the focal actor’s action, 
 include both under Added Constituent. 
