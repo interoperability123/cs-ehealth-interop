@@ -24,7 +24,7 @@ If you identify a Removed Constituent, it should exist in the (Barrier or Consti
 
 Internally check (do not output) whether the proposed solution changes the end or only the means. If it changes only the means, do not revise the goal. 
 
-- Name 
+- Name (the name should be informative but short, typically about 8 - 10 words)
 - ReEIF Layer (the allowed values are {Infrastructure, Applications, Information, Care Process, Polcy, Legal and Regulatory})
 - ReEIF Category (allowed values are in the ID field in the ReEIF Category spreadsheet)
 - Revised Goal 
